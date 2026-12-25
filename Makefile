@@ -1,6 +1,6 @@
 # Будет расти по ходу курса. Правило: команду, которую приходится
 # вспоминать по истории терминала, оформляем целью здесь.
-.PHONY: help install check data prepare train test lint serve mlflow-server
+.PHONY: help install check data prepare train eval test lint serve mlflow-server drift
 
 ifeq ($(OS),Windows_NT)
 VENV_BIN := .venv/Scripts
