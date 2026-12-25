@@ -1,0 +1,38 @@
+{
+  "contract_type=month-to-month": {
+    "n": 2015,
+    "roc_auc": 0.7782601069893887
+  },
+  "contract_type=one_year": {
+    "n": 1095,
+    "roc_auc": 0.8032897901318953
+  },
+  "contract_type=two_year": {
+    "n": 890,
+    "roc_auc": 0.7941253037139882
+  },
+  "internet_service=dsl": {
+    "n": 1674,
+    "roc_auc": 0.8041565676178744
+  },
+  "internet_service=fiber": {
+    "n": 1664,
+    "roc_auc": 0.7779496243923996
+  },
+  "internet_service=none": {
+    "n": 662,
+    "roc_auc": 0.7610302885761984
+  },
+  "tenure_bucket=первый год (1-12)": {
+    "n": 657,
+    "roc_auc": 0.7494008901061281
+  },
+  "tenure_bucket=второй год (13-24)": {
+    "n": 697,
+    "roc_auc": 0.7368934010152285
+  },
+  "tenure_bucket=старожилы (25+)": {
+    "n": 2646,
+    "roc_auc": 0.7874805256068873
+  }
+}
